@@ -7,11 +7,11 @@
 
 | Campo | Valor |
 | --- | --- |
-| Nombre completo | _Escribe aquí tu nombre_ |
-| Usuario de GitHub | _@tu-usuario_ |
-| Paralelo | _A / B / C_ |
+| Nombre completo | Wendy Nayeli Pañora Guevara |
+| Usuario de GitHub | wendy0305|
+| Paralelo | A  |
 | Unidad | _1_ |
-| Correo institucional | _tu_correo@uide.edu.ec_ |
+| Correo institucional | wepanoragu@uide.edu.ec |
 
 ## Entregas de la unidad
 

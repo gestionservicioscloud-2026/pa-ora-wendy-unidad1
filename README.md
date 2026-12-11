@@ -15,12 +15,9 @@
 
 ## Entregas de la unidad
 
-Agrega una fila por cada tarea o taller cuando la empieces. Cada entrega vive en su propia carpeta.
-
 | Carpeta | Entrega | Estado | Fecha de entrega |
 | --- | --- | --- | --- |
-| [`tarea-00-ejemplo`](tarea-00-ejemplo/) | Ejemplo de estructura (no se califica) | Ejemplo | — |
-| `tarea-01-...` | _Nombre de la tarea_ | En progreso | _dd/mm/aaaa_ |
+| [`taller-opciones-cloud`](taller-opciones-cloud/) | Taller de opciones cloud | Completada | — |
 
 ## Estructura del repositorio
 
